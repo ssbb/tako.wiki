@@ -2,9 +2,7 @@ Topre housings are designed for row stagger:
 
 <img width="350" alt="1" src="https://github.com/ssbb/tako/assets/3309586/d9de9889-4ec8-4766-ae70-bddc8839630f">
 
-You can put some screws between housings (see rounded cutouts at the sides) and dome strips designed to be used like this as well.
-
-But Tako is a column-staggered keyboard. And when we do the same we would get something like this:
+You can put some screws between housings (see rounded cutouts at the sides) and dome strips designed to be used like this as well. But Tako is a column-staggered keyboard. And when we do the same we would get something like this:
 
 <img width="350" alt="2" src="https://github.com/ssbb/tako/assets/3309586/671c667c-18ad-4fdc-83bc-727cee82aad0">
 
