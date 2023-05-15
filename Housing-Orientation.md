@@ -6,7 +6,7 @@ You can put some screws between housings (see rounded cutouts at the sides) and 
 
 <img width="350" alt="2" src="https://github.com/ssbb/tako/assets/3309586/671c667c-18ad-4fdc-83bc-727cee82aad0">
 
-Now there is no space for screws and you can't use dome strips because rows are misaligned. So it's logical to change housing orientation so cols are the new "rows".
+Now, there is no space for screws, and you can't use dome strips due to the misaligned rows. So it's logical to change the housing orientation, making columns the new "arows".
 
 <img width="350" alt="3" src="https://github.com/ssbb/tako/assets/3309586/42db4ae4-e0d5-4ad8-b8ab-0d0c198fdc44">
 
